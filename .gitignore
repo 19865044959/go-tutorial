@@ -1,0 +1,12 @@
+# 编辑器配置
+.idea/
+.vscode/
+*.iml
+
+# 编译器实验生成的中间产物
+ssa.html
+*.ast
+*.syntax.html
+
+# 编译出的可执行文件
+examples/ctxswitch/demo
